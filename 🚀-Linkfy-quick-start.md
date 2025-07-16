@@ -1,38 +1,33 @@
-> [!NOTE]
-> First, clone the example file and rename it as .env to set the environment variables:
-```bash 
-cp env.example .env 
-```
+> [!NOTE]  
+> Each workspace (`client/` and `server/`) has its own `.env` file.  You must create it by copying from its respective `.env.example` file:
+>
+> ```bash
+> # Frontend
+> cd client
+> cp .env.example .env
+>
+> # Backend
+> cd server
+> cp .env.example .env
+> ```
 
-# Frontend: dependencies and server 🎨 
-
-### Install frontend dependencies
-Navigate to the frontend folder and install the packages:
-
-```bash
-cd client
-yarn install
-```
-
-### Start the development server
-With everything installed, run:
-
-```bash
-yarn run dev
-```
-
-# Backend: dependencies and server 🖥️
-
-### Install backend dependencies
-From the root `(linkfy/)`:
+# Install dependencies
+From the root of the project, install all dependencies:
 
 ```bash
 yarn install
 ```
 
-### Starts NestJS server in development mode
+# Start the frontend 🎨 
 With everything installed, run:
 
 ```bash
-yarn run nest:dev
+yarn dev:client
+```
+
+# Start the backend 🖥️
+With everything installed, run:
+
+```bash
+yarn dev:server
 ```
